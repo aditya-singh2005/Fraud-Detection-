@@ -19,7 +19,7 @@ The dataset used in this project is from PayPal credit card transactions. It con
 ## Setup
 1. ** git Clone the repository**:
    ```git
-   https://github.com/Rawlingsofficial/My-Paypal>
+   https://github.com/aditya-singh2005/Fraud-Detection->
    ```
 2.  Install dependencies:
    ```python
